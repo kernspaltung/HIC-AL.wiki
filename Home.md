@@ -3,6 +3,7 @@
 # Templates
 
 - [Front Page](../blob/master/wiki/templates/front-page.md)
+- [Solidarity](../blob/master/wiki/templates/solidarity.md)
 
 
 # Content Types
