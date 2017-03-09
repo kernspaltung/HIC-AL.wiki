@@ -7,7 +7,7 @@
 
 # Content Types
 
-- [Call To Solidarity](../blob/master/wiki/content-types/call-to-solidarity.md)
+- [Alert](../blob/master/wiki/content-types/alert.md)
 - [News Item](../blob/master/wiki/content-types/news-item.md)
 - [Publication](../blob/master/wiki/content-types/publication.md)
 - Violations (VDB)
