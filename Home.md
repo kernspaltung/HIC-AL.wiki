@@ -7,12 +7,12 @@
 
 # Content Types
 
-- [Call To Solidarity](../blob/master/wiki/data-models/call-to-solidarity.md)
-- [News Item](../blob/master/wiki/data-models/news-item.md)
-- [Publication](../blob/master/wiki/data-models/publication.md)
+- [Call To Solidarity](../blob/master/wiki/content-types/call-to-solidarity.md)
+- [News Item](../blob/master/wiki/content-types/news-item.md)
+- [Publication](../blob/master/wiki/content-types/publication.md)
 - Violations (VDB)
 - Document (Habitat Library)
-- Urgent Action Appeals
+- [Urgent Action Appeals](../blob/master/wiki/content-types/urgent-action-appeal.md)
 - Activity
 - Member
 - Event
