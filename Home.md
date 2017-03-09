@@ -15,5 +15,5 @@
 - [Urgent Action Appeals](../blob/master/wiki/content-types/urgent-action-appeal.md)
 - Activity
 - Member
-- Event
-- Media Item
+- [Event](../blob/master/wiki/content-types/event.md)
+- [Media Item](../blob/master/wiki/content-types/media-item.md)
