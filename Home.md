@@ -2,4 +2,4 @@
 
 # Templates
 
-- [Front Page](wiki/templates/front-page.md)
+- [Front Page](../blob/master/wiki/templates/front-page.md)
