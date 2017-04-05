@@ -1,5 +1,7 @@
 # HIC-AL
 
+[Test|Test]
+
 A Web Platform for HIC-AL community, serving the regional office's communication needs, and aimed at giving featured presence to HIC-AL Members' voices in Latin America.
 
 A combination of HIC-net's editorial/informational specifications with a set of features designed with the dynamic of HIC-AL's regional Members.
