@@ -1,0 +1,36 @@
+# Espacio de Membrecía
+
+
+- El 95% de la información que fluye en la Red es via E-mail
+- Los miembros no usa la lista de correos, mandan sus contribciones vai email
+- Los miembros QUIEREN que se publique sus Contenidos, que son principalmente:
+   - Memorias de Eventos
+   - Documentos
+   - Fotos
+   - Documentos Importantes
+- Se ha recibido la sugerencia de que funcione más como una Plataforma / INTRANET / herramientas de trabajo colaborativo
+
+### Espacio de Miembros
+
+
+##### Funciones Actuales
+
+- Los miembros loggeados tienen acceso a información de contacto de otros miembros (privados)
+- Avisa qué Miembros están online
+- Actividades Globales del Miembro
+- Contribuciones del meimbro a Hic
+- Otras contribuciones de Miembros
+- Multilenguaje
+- Sirve para que los Admins de GS puedan compartir en la Red global, a partir de los Documentos de los Miembros
+- Los miembros podrían solicitar que una cosa se publique en la web global
+- Voto (de elección)
+
+##### Propuestas / Requerimientos Nuevos
+
+- Algunas opciones de info de perfil podrían refinarse/reconceptualizarse/reforzarse. p.ej. lasección de género)
+- Hay que buscar un modo más interactivo de conexión horizontal entre los miembros (quizas un app movil?)
+- Hay que realizar un planteamiento de Dinámicas de interacción entre
+   - Red Global y Miembros
+   - Red y Agentes externos
+   - Miembros y Miembros
+

@@ -80,74 +80,46 @@ Para esto, se necesita:
 
 
 
-# Trabajos
+# Trabajos posibles:
+
    - **Planeación UX**
       - Dialogar, planear, comunicar, estructurar deseos y necesidades. Formular requerimientos
-   - Contenidos
+      - Arquitectura de la Información
+      - Plan de Contenidos
+         - Estrategia Editorial
+         - Nuevos
+         - Anteriores
+         - Coordinación entre Regiones
+      - Diseño de Interfaz
+   - Gestión del Proyecto (Product Manager)
+   - Coordinación de Contenidos
    - Diseño Gráfico
    - Gestión de Comunidades
    - Mantenimiento Tecnológico
-   - Equipo interno Desarrollo **(opcional)**
-      - Alternativa:
-         - Outsourcing
-            - Consultoría
-            - Desarrollos (tras consultorías/cotizaciones)
+   - Desarrollo Tecnológico
+      - Arquitectura de Red
+      - Añadir nuevas características futuras
+      - Stack Tecnologico
+      - Planificar la inclusión de futuros desarrollos a añadir
+      - Equipo interno Desarrollo **(opcional)**
+         - Alternativa:
+            - Outsourcing
+               - Consultoría
+               - Desarrollos (tras consultorías/cotizaciones)
 
-- Desarrollo Tecnológico
-   - Arquitectura de Red
-   - Stack Tecnologico
-- Experiencia de Usuario
-   - Gestión del Proyecto
-   - Arquitectura de la Información
-   - Plan de Contenidos
-      - Estrategia Editorial
-      - Nuevos
-      - Anteriores
-      - Coordinación entre Regiones
-   - Diseño de Interfaz
-- Gestión de Comunidades
-   - Miembros
-   - Públicos
-- Soporte Técnico
-   - Añadir nuevas características
-   - Respaldar
-   - Coordinar esfuerzos para posibles futuros desarrollos
+
+   - Gestión de Comunidades (Community Manager)
+      - Miembros
+      - Públicos
+
+   - Soporte Técnico / Mantenimiento
 
 
 
-
-Oficinas independientes,
-
-cada una añade sus Herramientas y han ido expandiendo
-
-Sureste de Asia es muy independiente.
-
-HRLN - Mena tienen su CMS
-GS tiene su propio CMS. El desarrollador terminó su actividad en 2014
-
-MENA, HRLN y GS pretendían compartir sistema
+## Notas (sueltas)
 
 
-No se pudo completar el proyecto del portal por falta de soporte técnico
 
-- Revisar Las "herramientas"
-   - las que generan Reportes desde HLRN
-   - Sistema de Membresía
-
-- No se ha conseguido que los Miembros usen mucho la Herramienta de Miembros
-
-- Los miembros quieren estar en HIC por la difusión que piensan que HIC les dará.
-
-
-- SUGERENCIA: que funcione más como una Plataforma / INTRANET / herramientas de trabajo colaborativo
-
-   Secciones
-      - Inicio
-      - Info de Perfil
-         - 7 tabs
-
-
-## Requerimientos
 
 - La lista de Miembros, debe venir de una única Lista Central.
 
