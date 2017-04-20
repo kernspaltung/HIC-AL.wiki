@@ -28,4 +28,11 @@
   - Global Platform For The Right To The City
   - Academy
 - Learning
-  - Habitat Library
+    - Courses and programs
+    - Habitat Library
+      - Publications
+      - Multimedia (videos, photographs, audios, maps, newsletters, art and design)
+      - HIC Documents
+      - Events memory
+    - Glossary (HICkipedia) 
+  
