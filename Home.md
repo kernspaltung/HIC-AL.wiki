@@ -9,7 +9,7 @@ Specific Thematic Areas within the Platform will function the status of Microsit
 
 # Index
 
-- Sitemap
+- [[Sitemap|Sitemap]]
 - User Roles
 - [[Templates|Templates]]
 - [[Members Space|Members Space]]
