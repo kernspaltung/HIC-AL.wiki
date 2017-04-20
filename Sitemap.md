@@ -1,6 +1,11 @@
 # Sitemap
 
 - Home
+- Membership
+  - Log in (Member Area)
+  - Global Network
+  - Latin America
+  - Recent activity
 - About HIC
 - Activity 
   - Solidarity
@@ -10,10 +15,6 @@
   - News
   - Events
   - Archive (Past Activity)
-- Membership
-  - Global Network
-  - Latin America
-  - Recent activity
 - Thematic Areas
   - Housing and Land Rights
   - Social Production of Habitat
