@@ -3,8 +3,8 @@
 - Home
 - Membership
   - Log in (Members Area)
-  - Global Network
   - Latin America
+  - Global Network
   - Recent activity
 - About HIC
 - Activity 
