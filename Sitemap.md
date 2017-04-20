@@ -13,7 +13,7 @@
     - Urgent actions
     - Violations Data Base
   - News
-  - Events
+  - Events (Calendar)
   - Archive (Past Activity)
 - Thematic Areas
   - Housing and Land Rights
