@@ -1,0 +1,31 @@
+# Sitemap
+
+- Home
+- Membership
+  - Log in (Members Area)
+  - Latin America
+  - Global Network
+  - Recent activity
+- About HIC
+- Activity 
+  - Solidarity
+    - Alerts and complaints
+    - Urgent actions
+    - Violations Data Base
+  - News
+  - Events
+  - Archive (Past Activity)
+- Thematic Areas
+  - Housing and Land Rights
+  - Social Production of Habitat
+  - Sustainable Environment
+  - Gender Equality
+  - Right to the City
+- Working groups
+  - Social Production of Habitat
+  - Popular Committees
+  - Hábitat III
+  - Global Platform For The Right To The City
+  - Academy
+- Learning
+  - Habitat Library
