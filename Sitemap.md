@@ -5,7 +5,7 @@
 - Calendar
 - Archive (Past Activity)
 - Thematic Areas
-- Members
+- Membership
   - Solidarity
 - About HIC
 - HIC Academia
