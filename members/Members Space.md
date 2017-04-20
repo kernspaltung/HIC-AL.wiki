@@ -1,4 +1,4 @@
-# Espacio de Membrecía
+# Membership Space
 
 
 - El 95% de la información que fluye en la Red es via E-mail
@@ -33,4 +33,3 @@
    - Red Global y Miembros
    - Red y Agentes externos
    - Miembros y Miembros
-
