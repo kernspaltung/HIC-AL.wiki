@@ -11,6 +11,9 @@
   - Events
   - Archive (Past Activity)
 - Membership
+  - Global Network
+  - Latin America
+  - Recent activity
 - Thematic Areas
   - Housing and Land Rights
   - Social Production of Habitat
