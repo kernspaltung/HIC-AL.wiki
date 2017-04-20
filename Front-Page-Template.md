@@ -11,12 +11,12 @@
 - Academia
 
 
-- #### Cover
+#### Cover
    - Background Image
    - HIC-AL name & logo
    - 1 introductory sentence
 
-- #### Solidarity:
+#### Solidarity:
 Alerts, Urgent Action Appeals , Violation Records
    - Most recent / Featured Solidarity Content
    - An expandable Grid with all active Solidarity Contents.
@@ -29,7 +29,7 @@ Alerts, Urgent Action Appeals , Violation Records
       - Region (_Name of City, Country_)
       - "View More" Link
 
-- #### Featured Content Areas
+#### Featured Content Areas
    - Three Areas for placing Featured Content (any Content Type inside the Platform can be placed here). If there are no Featured Contents (or not enough), the platform will select up to 3 recent Content Items from all the Platform
       - 1 Main Content Item
       - 2 Secondary Content Items
@@ -47,7 +47,7 @@ Alerts, Urgent Action Appeals , Violation Records
 
 
 
-- #### Calendar
+#### Calendar
    - Recent Events
       - List of Recent Events         
    - Upcoming Events
@@ -61,7 +61,7 @@ Alerts, Urgent Action Appeals , Violation Records
       - "View More" Link
    - View Calendar Link
 
-- #### Members' Area
+#### Members' Area
    - Sign-up / Login invitation
       - Icon
       - 1 short paragraph
@@ -79,7 +79,7 @@ Alerts, Urgent Action Appeals , Violation Records
    - Link to Full Members List
 
 
-- #### HIC Network
+#### HIC Network
    - Brief Introduction to concept of Habitat
       - Title
       - Subtitle
@@ -113,7 +113,7 @@ Alerts, Urgent Action Appeals , Violation Records
             - 1 explanatory sentence
 
 
-- #### Recent News
+#### Recent News
 
    - List of up to 6 recent News Items:
       - Title
@@ -124,7 +124,7 @@ Alerts, Urgent Action Appeals , Violation Records
       - Categories
       - "View More" Link
 
-- #### Academia
+#### Academia
    - Introductory Text
    - Library
       - Slider with latest Publications         
