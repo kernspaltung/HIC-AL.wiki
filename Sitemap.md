@@ -11,7 +11,6 @@
   - Events
   - Archive (Past Activity)
 - Membership
-  - 
 - Thematic Areas
   - Housing and Land Rights
   - Social Production of Habitat
