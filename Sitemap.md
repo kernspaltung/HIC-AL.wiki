@@ -7,8 +7,8 @@
 - Thematic Areas
 - Members
   - Solidarity
-- HIC
-- Library / Biblioteca
-- Academia
+- About HIC
+- HIC Academia
+  - Habitat Library
 - Microsites
 
