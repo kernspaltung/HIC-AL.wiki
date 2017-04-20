@@ -1,7 +1,6 @@
 # HIC-AL
 
 
-
 A Web Platform for HIC-AL community, serving the regional office's communication needs, and aimed at giving featured presence to HIC-AL Members' voices in Latin America.
 
 A combination of HIC-net's editorial/informational specifications with a set of features designed with the dynamic of HIC-AL's regional Members.
@@ -10,12 +9,12 @@ Specific Thematic Areas within the Platform will function the status of Microsit
 
 # Index
 
-- [Sitemap](../sitemap.md)
-- [Roles](../roles.md)
-- [Templates](../templates.md)
-- [Pages](../pages.md)
-- [Content Types](../content-types.md)
-- [Content Administration](../content-administration.md)
+- Sitemap
+- User Roles
+- [[Templates|Templates]]
+- Pages
+- Content Types
+- Content Administration
 
 ### **New proposals:**
 
