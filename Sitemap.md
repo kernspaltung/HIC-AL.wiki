@@ -3,11 +3,11 @@
 - Home
 - About HIC
 - Activity (Updates)
-  - News
+  - Solidarity
   - Calendar
+  - News
   - Archive (Past Activity)
 - Membership
-  - Solidarity
 - Thematic Areas
 - HIC Academia
   - Habitat Library
