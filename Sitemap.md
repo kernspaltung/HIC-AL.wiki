@@ -2,7 +2,7 @@
 
 - Home
 - Membership
-  - Log in (Member Area)
+  - Log in (Members Area)
   - Global Network
   - Latin America
   - Recent activity
