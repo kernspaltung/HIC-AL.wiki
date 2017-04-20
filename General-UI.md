@@ -24,12 +24,9 @@ The General UI is comprised of multiple Navigation Menus. Most of them have mult
    - Themes Widget
       - Thematic Areas (4-5)
          - Sub-Themes
-   - Library
-      - Library Link
-         - Media
-            - Media Types
-         - Documents
-            - Document Types
+   - Academia Widget
+     - Library
+     - Courses
 - Sidebar 2
    - Microsites
       - Slider (2 - 3 Microsites per slide)
