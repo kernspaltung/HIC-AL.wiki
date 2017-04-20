@@ -2,7 +2,7 @@
 
 - Home
 - About HIC
-- Activity
+- Activity (Updates)
   - News
   - Calendar
   - Archive (Past Activity)
