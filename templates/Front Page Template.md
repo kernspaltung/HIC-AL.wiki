@@ -15,6 +15,10 @@
    - Background Image
    - HIC-AL name & logo
    - 1 introductory sentence
+   - Call To Actions
+      - 2 Call to Actions
+         - 1 sentence
+         - Button with Label
 
 #### Solidarity:
 Alerts, Urgent Action Appeals , Violation Records
