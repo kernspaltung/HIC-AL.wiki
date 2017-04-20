@@ -16,6 +16,15 @@ Specific Thematic Areas within the Platform will function the status of Microsit
 - Content Types
 - Content Administration
 
+# Target Audience
+
+HIC Structures' Workers
+Members
+Students
+Academics
+Activists
+General Audience
+
 ### **New proposals:**
 
 - Campaign:

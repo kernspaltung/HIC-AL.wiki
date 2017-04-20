@@ -2,8 +2,9 @@
 
 ### Index:
 - Cover
-- Solidarity
 - Featured Content Areas
+- Solidarity
+- Habitat Concept Introduction
 - Calendar
 - Members' Area
 - HIC Network
@@ -47,7 +48,11 @@ Alerts, Urgent Action Appeals , Violation Records
          - Link to View More
 
 
+#### Habitat Concept Introduction
 
+Title: "What is Habitat?"
+1 statement
+2 short paragraphs
 
 
 
