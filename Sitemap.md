@@ -16,6 +16,7 @@
   - Calendar
     - Events
     - Open Calls
+  - Portuguese
   - Archive (Past Activity)
 - Thematic Areas
   - Housing and Land Rights
