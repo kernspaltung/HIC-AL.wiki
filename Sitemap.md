@@ -5,7 +5,7 @@
 - News
 - Calendar
 - Archive (Past Activity)
-- Themes
+- Thematic Areas
 - Members
 - HIC
 - Library / Biblioteca
