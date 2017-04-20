@@ -4,11 +4,11 @@
 - About HIC
 - Activity (Updates)
   - Solidarity
-  - Calendar
   - News
+  - Events
   - Archive (Past Activity)
 - Membership
 - Thematic Areas
-- HIC Academia
+- Learning
   - Habitat Library
 - Microsites
