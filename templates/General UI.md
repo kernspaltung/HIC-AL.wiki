@@ -5,44 +5,70 @@ Website Components which are always visible in the Platform, regardless of which
 The General UI is comprised of multiple Navigation Menus. Most of them have multiple hierarchical levels.
 
 
-- Top Bar:
+
+### Index:
+
+
+- Top Bar
+   - Logo
+   - Menu
+   - Members
+- Page Scroll Menu
+- Sidebar 1
+   - Thematic Areas
+   - Habitat Library
+- Sidebar 2
+   - Calendar
+   - Microsites
+   - Featured
+- Filters
+- Footer
+
+#### Top Bar:
    - Site Menu (Sitemap)
    - HIC
-   - Member Account Buttons
-      -(if not Logged In)
+   - Membership Menu
+      - Membership Pages
+         - Latin America
+         - Global Network
+         - Recent activity
+      - **(if not Logged In)**
          - Member Login/Logout
-         - Member Sign-In
-      -(if Logged In)
+         - Member Sign-In **(personal or group access?)**
+      - **(if Logged In)**
          - Member Quick View
             - Avatar
             - Name
          - Log-Out
 
-- Optional:[Page Scroll Menu](../blob/master/wiki/templates/shared-components/page-scroll-menu.md)
+#### [Page Scroll Menu](../blob/master/wiki/templates/shared-components/page-scroll-menu.md) (Optional)
 
-- Sidebar 1
+#### Sidebar 1
    - Themes Widget
       - Thematic Areas (4-5)
          - Sub-Themes
-   - Library
-      - Library Link
-         - Media
-            - Media Types
-         - Documents
-            - Document Types
-- Sidebar 2
-   - Microsites
-      - Slider (2 - 3 Microsites per slide)
-   - Brazil Widget
-      - Slider (posts list page slider - 2 or 3 per slide )
-- Footer
+   - Learning
+      - Habitat Library
+      - Courses and Programs
 
-   - Footer 1: Filter by Country / Region
-      - Map Graphic
-         - Expandable Element
-            - Country Dropdown:
-            - After selecting:
-               - Region List
+#### Sidebar 2
+   - Solidarity Widget
+      - Slider
+   - Working Groups
+      - Slider
+   - Calendar Link
+      - Slider
+
+#### Footer
+
+   - Footer 1: Filters
+      - by Country / Region
+         - Select a Country
+         - Select a Region
+      - by Theme (?)
+      - by Term (?)
+
+
    - Footer 2: Contact / Info
       - Contact Information
       - Copyright

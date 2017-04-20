@@ -1,38 +1,36 @@
 # Front Page Template Description
 
 ### Index:
+
 - Cover
 - Featured Content Areas
+- News
+- Calendar: Next Events
+- Academia: Courses And Programs
 - Solidarity
 - Habitat Concept Introduction
-- Calendar
 - Members' Area
 - HIC Network
 - Recent News
-- Academia
+
 
 
 #### Cover
    - Background Image
    - HIC-AL name & logo
    - 1 introductory sentence
+   - Featured Content Area
+      - Image
+      - Title
+      - Publish Date
+      - Description
+
    - Call To Actions
       - 2 Call to Actions
          - 1 sentence
          - Button with Label
 
-#### Solidarity:
-Alerts, Urgent Action Appeals , Violation Records
-   - Most recent / Featured Solidarity Content
-   - An expandable Grid with all active Solidarity Contents.
-   - Each displayed Solidarity Content has:
-      - Title
-      - Image
-      - End and/or Start Dates
-      - Short Description
-      - HIC-AL Member Name
-      - Region (_Name of City, Country_)
-      - "View More" Link
+
 
 #### Featured Content Areas
    - Three Areas for placing Featured Content (any Content Type inside the Platform can be placed here). If there are no Featured Contents (or not enough), the platform will select up to 3 recent Content Items from all the Platform
@@ -46,6 +44,21 @@ Alerts, Urgent Action Appeals , Violation Records
          - Image
          - Short description
          - Link to View More
+
+
+
+#### Solidarity:
+Alerts, Urgent Action Appeals , Violation Records
+   - Most recent / Featured Solidarity Content
+   - An expandable Grid with all active Solidarity Contents.
+   - Each displayed Solidarity Content has:
+      - Title
+      - Image
+      - End and/or Start Dates
+      - Short Description
+      - HIC-AL Member Name
+      - Region (_Name of City, Country_)
+      - "View More" Link
 
 
 #### Habitat Concept Introduction
