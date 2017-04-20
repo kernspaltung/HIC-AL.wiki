@@ -4,7 +4,7 @@
 - Solidarity
    - Alerts
    - Urgent Action Appeals
-   - Violations
+   - Violations Data Base
 - News
 - Calendar
    - Ongoing Events and Campaigns
