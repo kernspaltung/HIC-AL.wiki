@@ -1,0 +1,39 @@
+# Sitemap
+
+- Home
+- Solidarity
+   - Alerts
+   - Urgent Action Appeals
+   - Violations
+- News
+- Calendar
+   - Ongoing Events and Campaigns
+   - Open calls
+   - Upcoming Events
+- Archive (Past Activity)
+- Themes
+   - Main Thematic Areas
+      - Themes Listing
+- Members
+   - Map
+   - Solidarity
+   - Activity
+   - Publications
+- HIC: Coalition
+   - HIC-AL
+      - Members
+         - Brazil
+
+- Library / Biblioteca
+   - Publicationsd)
+   - Documents
+   - Multimedia
+   - Publications by Others
+- Academia
+   - Courses
+   - Library
+   - Glossary
+- Microsites
+   - Name of Microsite 1
+   - Name of Microsite 2
+   - ...
