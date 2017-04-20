@@ -29,7 +29,7 @@
   - Academy
 - Learning
     - Courses and programs
-    - Library
+    - Library (Habitat Library)
       - Publications (books and articles)
       - Multimedia (videos, photographs, audios, maps, newsletters, art and design)
       - HIC Documents
