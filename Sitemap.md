@@ -2,13 +2,16 @@
 
 - Home
 - About HIC
-- Activity (Updates)
+- Activity 
   - Solidarity
   - News
   - Events
   - Archive (Past Activity)
 - Membership
-- Thematic Areas
+- Our work
+  - Thematic Areas
+  - PSH Group 
+  - Comités Populares
+  - Hábitat III
 - Learning
   - Habitat Library
-- Microsites
