@@ -17,12 +17,12 @@ The General UI is comprised of multiple Navigation Menus. Most of them have mult
 - Sidebar 1
    - Thematic Areas
    - Learning
-     - Library Link
-     - Courses and Programs
-     - Glossary
+     - "Library" Link
+     - "Courses and Programs" Link
+     - "Glossary" Link
 - Sidebar 2
-   - Calendar
-   - Microsites
+   - Solidarity
+   - Working Groups
    - Featured
 - Filters
 - Footer
