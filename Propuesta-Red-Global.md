@@ -1,19 +1,18 @@
-- Minuta Reunión
-- Dejar por escrito nuestros Avances
-- Enlistar Obstáculos / Dificultades
--
-
-# Conclusiones
-
-- El área de Academia es fundamental y estratégica, y aún debe ser conceptualizada a detalle.
-   - Debe ser un espacio de Educación con una estructura muy pedagógica: el conocimiento de estar muy bien estructurado.
-   - Para los Miembros, HIC es una Escuela. La parte de Academia y Medioteca son, en este sentido, fundamentales.
+# Propuesta Red Global HIC
 
 
+# Temas
 
+
+### Gestión de Comunidades
 - Se necesita organizar una Gestión de Comunidades para:
    - Organizar la difusión de contenidos
    - Coordinar contribuciones de contenido de Miembros.
+   - Fomentar participación de miembros
+
+
+
+### Coordinación Editorial / Contenidos
 
 - Se necesita establecer una Coordinación de Contenidos para:
    - Migrar contenidos anteriores pertinentes
@@ -21,7 +20,17 @@
    - Moderar contribuciones de Contenido
 
 
-## Membresía
+### Academia
+
+- El área de Academia es fundamental y estratégica, por lo que debe tener una presencia importante en el sitio. Para los Miembros, HIC es una Escuela. La parte de Academia y Medioteca son, en este sentido, fundamentales.
+   - Debe ser un espacio de Educación con una estructura muy pedagógica:
+   - El conocimiento de estar muy bien estructurado.
+
+
+
+
+
+### Membresía
    - Existen inconsistencia(s) entre diversas Lista(s) de Miembros.
    - Necesitamos conocer el status actual del Espacio de Membresía
       - Alcance proyectado inicialmente (p. ej., especificaciones anteriores)
@@ -32,23 +41,61 @@
 
 
 
-# Reunión con Álvaro
 
 
 
 # Propuesta de Desarrollo Global
 
-Ante la pregunta de qué se necesitaría idealmente para resolver la situación tecnológica de la Plataforma HIC, proponemos la siguiente estrategia:
+Ante la situación de desconexión, dificultades de coordinación de contenidos e inconsistencias existentes entre los distintos portales de HIC, así como el espacio de Miembros, proponemos una estrategia tecnológica para vincular los distintos componentes de la red.
 
-Una red de aplicaciones distribuidas entre la Coordinación Central (GS) y las Oficinas Regionales. Existe una aplicación que concentra los Contenidos, permitiendo visualizar y administrar todos los contenidos, incluyendo aquellos contribuidos por las Oficinas Regionales.
 
-- Sistema distribuido en Red: Múltiples servicios interconectados a través de APIs.
-- Para las Oficinas Regionales: Múltiples copias de la misma aplicación, permitiendo modificaciones a cada instancia
-- Aplicación Central que permite administrar todos los Contenidos de todas las aplicaciones
-- Aplicación Central que permite la administración de la Membresía
-- Servicio de Espacio para Miembros **(aún por definir)**
-- Deberá existir la capacidad de las Oficinas Regionales de modificar la apariencia y Criterios Editoriales de su propio sitio, así como de añadir los Módulos o Componentes que crean necesario.
+La propuesta para la red es que existan tres Aplicaciones que se interconectan: una Aplicación Central, una Aplicación para Miembros, y una Aplicación Regional. Para esta última (la Aplicación Regional), se instalaría una copia por cada Oficina Regional.
 
+Cabe destacar que cada Oficina Regional podría modificar o expandir su propia versión, dando un nivel de autonomía editorial y de diseño.
+
+Los Contenidos podrán ser publicados desde cualquiera de las Aplicaciones, y éstas compartirían de manera sincronizada los Contenidos pertinentes.
+
+
+El espacio para Miembros servirá como un Portal al que se podrá ingresar como individuo, a título personal, y ofrecerá la capacidad de Contribuir Contenidos a la red, brindar Actualizaciones de Información, dar acceso a Contenidos Internos, y facilitar los trabajos y Coordinación a través de algunas herramientas de Trabajo Colaborativo.
+
+
+Las ventajas de construir un sistema así serían:
+
+- Independencia de cada Oficina Regional para modificar, rediseñar o expandir el diseño y las funcionalidades de su Portal Regional.
+
+- Mayor seguridad ante desperfectos o ataques. Cada una de las Aplicaciones Regionales es su propio sistema con su propia copia de los datos que necesita. Si se cae un Portal, o la Aplicación Central, los distintos portales mantendrían su funcionamiento.
+
+
+- Simplicidad de mantenimiento:
+Las Aplicaciones Regionales se actualizarán automáticamente, de modo que cualquier mejora o corrección contribuida a todo el sistema beneficie automáticamente a todos los Sitios.
+
+- Coordinación Centralizada de Contenidos: Desde la Aplicación Central se pueden administrar Contenidos y Recursos Compartidos entre las Aplicaciones Regionales
+
+- Ofrece una
+
+
+#### Propuesta de Solución Técnica
+
+- Tres tipos de Aplicaciones:
+   1. Aplicación Central (Coordinación Central de Miembros, Contenidos)
+   1. Aplicación para Membresía (Plataforma en Línea de participación de Miembros)
+   1. Aplicación Regional
+
+- Para la Aplicación Regional, se ofrecerá un Tema (Diseño Predeterminado) que podrá ser utilizado por cada Oficina Regional, pero que también podrá ser modificado o expandido.
+
+- Las Aplicaciones Regionales tendrán algunas Secciones en las que también se compartan y presenten algunos Contenidos provenientes de otras partes de la red (Por ejemplo, al consultar la Membresía de HIC, podremos navegar las distintas Regiones y encontrar aquellos Miembros que existan en cada una a nivel global.
+
+- Las aplicaciones estarán construidas sobre Wordpress.
+
+- Cada Aplicación podrá ser instalada en su propio servidor, necesitando solamente los requerimientos normales de Wordpress.
+
+
+- Las aplicaciones se interconectarán y sincronizarán haciendo uso de la API REST que viene incluida con las versiones recientes de Wordpress.
+
+- Cualquier cambio o contribución en Contenidos compartidos, se verá reflejado inmediatamente en todas las otras Aplicaciones.
+
+
+- El sistema podrá ser configurado para facilitar los flujos editoriales que se decida establecer para toda la Red.
 
 
 Para esto, se necesita:
@@ -60,90 +107,37 @@ Para esto, se necesita:
 
 
 
-## Tareas
 
-- Aclarar Situación de inconsistencia(s) de Lista(s) de Miembros
-- Concluir documento de Comentarios
-- Comunicar propuesta de Organización tras Sorteo de Cartas
-- Aclarar, de nuestra Propuesta, cuáles son nuestras ideas, y cuáles son tomadas o modificadas a partir Documento original.
-
-
-### Diagnóstico / Propuestas
-
-- Comentarios a Documento de Contenidos
-- Obstáculos en Planeación y Desarrollo
-- Aclarar situacioń de Open Source / Seguridad [p.ej. Wordpress](https://github.com/WordPress/WordPress)
-- Compartir nuestro Avance
-
-- Aclarar problemas de Área Miembros
-
-
-
-
-# Trabajos posibles:
+# Trabajos a Realizar
 
    - **Planeación UX**
       - Dialogar, planear, comunicar, estructurar deseos y necesidades. Formular requerimientos
-      - Arquitectura de la Información
-      - Plan de Contenidos
-         - Estrategia Editorial
-         - Nuevos
-         - Anteriores
-         - Coordinación entre Regiones
-      - Diseño de Interfaz
-   - Gestión del Proyecto (Product Manager)
-   - Coordinación de Contenidos
+   - Contenidos
    - Diseño Gráfico
    - Gestión de Comunidades
    - Mantenimiento Tecnológico
-   - Desarrollo Tecnológico
-      - Arquitectura de Red
-      - Añadir nuevas características futuras
-      - Stack Tecnologico
-      - Planificar la inclusión de futuros desarrollos a añadir
-      - Equipo interno Desarrollo **(opcional)**
-         - Alternativa:
-            - Outsourcing
-               - Consultoría
-               - Desarrollos (tras consultorías/cotizaciones)
+   - Equipo interno Desarrollo **(opcional)**
+      - Alternativa:
+         - Outsourcing
+            - Consultoría
+            - Desarrollos (tras consultorías/cotizaciones)
 
-
-   - Gestión de Comunidades (Community Manager)
-      - Miembros
-      - Públicos
-
-   - Soporte Técnico / Mantenimiento
-
-
-
-## Notas (sueltas)
-
-
-
-
-- La lista de Miembros, debe venir de una única Lista Central.
-
-- Necesita una Campaña de comunicación para volver a Convocar
-
-- Simplificar Login: habilitar login FB y otras
-
-- Necesidad de Poder Colocar contenidos temporalmetne en sitios destacados
-
-- Capacidad de abrir Blogs o espacios de Contenido para Momentos o Eventos específicos
-
-- Que los Usuarios que publican Contenidos que solo pueden ser "Borrador"
-
-
-- Blog de Presidencia
-   - Perfil
-   - Contenidos que reflejan su actividad
-   - Incorporación de sus Redes Sociales
-- Subir noticias y contenidos a cualquiera de las páginas de manera conjunta.
-
-- Es importante mantener consistencia con los "Tipos de Contenidos"
-
-- Revisión Estética
-
-- Revisión de Experiencia de Usuario
-
-- Necesitan Soporte Técnico
+- Desarrollo Tecnológico
+   - Arquitectura de Red
+   - Stack Tecnologico
+- Experiencia de Usuario
+   - Gestión del Proyecto
+   - Arquitectura de la Información
+   - Plan de Contenidos
+      - Estrategia Editorial
+      - Nuevos
+      - Anteriores
+      - Coordinación entre Regiones
+   - Diseño de Interfaz
+- Gestión de Comunidades
+   - Miembros
+   - Públicos
+- Soporte Técnico
+   - Añadir nuevas características
+   - Respaldar
+   - Coordinar esfuerzos para posibles futuros desarrollos
