@@ -110,34 +110,34 @@ Para esto, se necesita:
 
 # Trabajos a Realizar
 
-   - **Planeación UX**
-      - Dialogar, planear, comunicar, estructurar deseos y necesidades. Formular requerimientos
-   - Contenidos
-   - Diseño Gráfico
-   - Gestión de Comunidades
-   - Mantenimiento Tecnológico
-   - Equipo interno Desarrollo **(opcional)**
-      - Alternativa:
-         - Outsourcing
-            - Consultoría
-            - Desarrollos (tras consultorías/cotizaciones)
-
-- Desarrollo Tecnológico
-   - Arquitectura de Red
-   - Stack Tecnologico
-- Experiencia de Usuario
+Diseño / Planeación de Experiencia de Usuario
+(UX)
+   - Mediación para una planeación inclusiva
    - Gestión del Proyecto
    - Arquitectura de la Información
    - Plan de Contenidos
       - Estrategia Editorial
-      - Nuevos
-      - Anteriores
-      - Coordinación entre Regiones
+      - Contenidos Nuevos
+      - Contenidos Anteriores      
+   - Diseño de Interacción
    - Diseño de Interfaz
+- Coordinación de Contenidos
+   - Gestionar Contribuciones de Contenido desde distintas Regiones y Membresía
+- Diseño Gráfico
 - Gestión de Comunidades
-   - Miembros
-   - Públicos
-- Soporte Técnico
-   - Añadir nuevas características
-   - Respaldar
-   - Coordinar esfuerzos para posibles futuros desarrollos
+   - Mantener actividad en Redes Sociales
+   - Fomentar Participación y Coordinación de Membresía
+   - Correspondencia con el Público
+
+- Tecnología:
+   - Equipo de Desarrollo:
+      - Opciones:
+         - Interno (con miembros en diversas Oficians Regionales)
+         - Externo (outsourcing)
+            - Consultoría
+            - Desarrollos (después de consultoría y cotización)
+   - Soporte Técnico / Mantenimiento
+      - Monitoreo
+      - Respaldo
+      - Administración de Servidores
+      - Coordinar esfuerzos para planear e incorporar posibles futuros desarrollos con el sistema técnico base.
