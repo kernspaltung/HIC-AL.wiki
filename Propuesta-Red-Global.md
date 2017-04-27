@@ -30,14 +30,9 @@
 
 
 
-### Membresía
-   - Existen inconsistencia(s) entre diversas Lista(s) de Miembros.
-   - Necesitamos conocer el status actual del Espacio de Membresía
-      - Alcance proyectado inicialmente (p. ej., especificaciones anteriores)
-      - Situación de desarrollo tecnológico
-      - Herramientas tecnológicas actuales
-      - Evaluación de la participación de Miembros
+### Espacio de Membresía
 
+Se plantea una reactivación del desarrollo un [[Espacio de Membresía|Espacio de Membresía]], el cual servirá como un Portal al que se podrá ingresar como individuo, a título personal, o como representante de una Organización Miembro. Ofrecerá la capacidad de Contribuir Contenidos a la red, brindar Actualizaciones de Información, dar acceso a Contenidos Internos, y facilitar los trabajos y Coordinación a través de algunas herramientas de Trabajo Colaborativo.
 
 
 
@@ -56,14 +51,11 @@ Cabe destacar que cada Oficina Regional podría modificar o expandir su propia v
 Los Contenidos podrán ser publicados desde cualquiera de las Aplicaciones, y éstas compartirían de manera sincronizada los Contenidos pertinentes.
 
 
-El espacio para Miembros servirá como un Portal al que se podrá ingresar como individuo, a título personal, y ofrecerá la capacidad de Contribuir Contenidos a la red, brindar Actualizaciones de Información, dar acceso a Contenidos Internos, y facilitar los trabajos y Coordinación a través de algunas herramientas de Trabajo Colaborativo.
-
-
 Las ventajas de construir un sistema así serían:
 
 - Independencia de cada Oficina Regional para modificar, rediseñar o expandir el diseño y las funcionalidades de su Portal Regional.
 
-- Mayor seguridad ante desperfectos o ataques. Cada una de las Aplicaciones Regionales es su propio sistema con su propia copia de los datos que necesita. Si se cae un Portal, o la Aplicación Central, los distintos portales mantendrían su funcionamiento.
+- Una red descentralizada es más resistente: Mayor seguridad ante desperfectos o ataques. Cada una de las Aplicaciones Regionales es su propio sistema con su propia copia de los datos que necesita. Si se cae un Portal, o la Aplicación Central, los distintos portales mantendrían su funcionamiento.
 
 
 - Simplicidad de mantenimiento:
@@ -71,7 +63,7 @@ Las Aplicaciones Regionales se actualizarán automáticamente, de modo que cualq
 
 - Coordinación Centralizada de Contenidos: Desde la Aplicación Central se pueden administrar Contenidos y Recursos Compartidos entre las Aplicaciones Regionales
 
-- Ofrece una
+- Acceso Limitado a usuarios: Se podrá dar acceso a individuos para que contribuyan Contenido, sin arriesgar en ninǵun momento la integridad de la Red Global.
 
 
 #### Propuesta de Solución Técnica
@@ -106,7 +98,17 @@ Para esto, se necesita:
 
 
 
+###### Ventajas del uso de Wordpress
 
+- Es herramienta Open Source.
+
+- Soluciona una gran cantidad de temas de infraestructura y Gestión Editorial de manera automática.
+
+- Es una aplicación segura y confiable, con actualizaciones regulares.
+
+- Las versiones actuales incluyen una API REST, lo que simplifica enormemente la interconexión entre aplicaciones.
+
+- Wordpress es sencillo de modificar o expandir, lo que proporciona un cierto nivel de autonomía a cada Oficina Regional.
 
 # Trabajos a Realizar
 

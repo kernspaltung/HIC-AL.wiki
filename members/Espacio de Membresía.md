@@ -1,4 +1,4 @@
-# Membership Space
+# Espacio de Membresía
 
 
 - El 95% de la información que fluye en la Red es via E-mail
