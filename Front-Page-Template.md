@@ -17,8 +17,9 @@
 
 #### Cover
    - Background Image
-   - HIC-AL name & logo
-   - 1 introductory sentence
+   - HIC-AL identity
+     - Name & logo
+     - 1 introductory sentence
    - Featured Content Area
       - Image
       - Title
