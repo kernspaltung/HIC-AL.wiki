@@ -110,10 +110,13 @@ Para esto, se necesita:
 
 # Trabajos a Realizar
 
-Diseño / Planeación de Experiencia de Usuario
+1. #### Diseño / Planeación de Experiencia de Usuario
 (UX)
    - Mediación para una planeación inclusiva
+   - Diálogo con actores involucrados
    - Gestión del Proyecto
+      - Coordinación con Equipo de Desarrollo
+      - Verificación de Entregables
    - Arquitectura de la Información
    - Plan de Contenidos
       - Estrategia Editorial
@@ -121,15 +124,16 @@ Diseño / Planeación de Experiencia de Usuario
       - Contenidos Anteriores      
    - Diseño de Interacción
    - Diseño de Interfaz
-- Coordinación de Contenidos
+   - Pruebas de Usuario
+1. #### Coordinación de Contenidos
    - Gestionar Contribuciones de Contenido desde distintas Regiones y Membresía
-- Diseño Gráfico
-- Gestión de Comunidades
+1. #### Diseño Gráfico
+1. #### Gestión de Comunidades
    - Mantener actividad en Redes Sociales
    - Fomentar Participación y Coordinación de Membresía
    - Correspondencia con el Público
 
-- Tecnología:
+1. #### Tecnología:
    - Equipo de Desarrollo:
       - Opciones:
          - Interno (con miembros en diversas Oficians Regionales)
