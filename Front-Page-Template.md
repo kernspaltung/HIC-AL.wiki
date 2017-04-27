@@ -25,6 +25,7 @@
       - Title
       - Publish Date
       - Description
+      - "View More" Button
 
    - Call To Actions
       - 2 Call to Actions
