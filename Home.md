@@ -9,10 +9,9 @@ Specific Thematic Areas within the Platform will function the status of Microsit
 
 # Index
 
-- [[Sitemap|Sitemap]]
-- User Roles
 - [[Templates|Templates]]
 - [[Members Space|Members Space]]
+- [[User Roles|User-Roles]]
 - Content Types
 - Content Administration
 
