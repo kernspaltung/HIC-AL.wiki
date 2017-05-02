@@ -4,6 +4,7 @@
 
 - Cover
 - Featured Content Areas
+- Website Section Introduction
 - News
 - Calendar: Next Events
 - Academia: Courses And Programs
@@ -20,12 +21,7 @@
    - HIC-AL identity
      - Logo With Name
      - 1 introductory sentence
-   - Featured Content Area
-      - Image
-      - Title
-      - Publish Date
-      - Description
-      - "View More" Button
+   
 
    - Call To Actions
       - 2 Call to Actions
@@ -36,8 +32,6 @@
 
 #### Featured Content Areas
    - Three Areas for placing Featured Content (any Content Type inside the Platform can be placed here). If there are no Featured Contents (or not enough), the platform will select up to 3 recent Content Items from all the Platform
-      - 1 Main Content Item
-      - 2 Secondary Content Items
       - Each Content Item has:
          - Title
          - Date
@@ -47,6 +41,13 @@
          - Short description
          - Link to View More
 
+
+#### Website Section Introduction
+
+Quick introduction and link to each of the 5 Main sitemap's sections.
+- Icon
+- Title
+- Short Sentence.
 
 
 #### Solidarity:
