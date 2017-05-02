@@ -13,6 +13,7 @@
 - Members' Area
 - HIC Network
 - Recent News
+- Contact Area
 
 
 
@@ -45,9 +46,10 @@
 #### Website Section Introduction
 
 Quick introduction and link to each of the 5 Main sitemap's sections.
-- Icon
-- Title
-- Short Sentence.
+- Each Section Introduction will have:
+  - Icon
+  - Title
+  - Short Sentence.
 
 
 #### Solidarity:
@@ -163,4 +165,11 @@ Title: "What is Habitat?"
    - HICipedia:
       - 1 Introductory paragraph
       - Link Button
-abc
+
+
+#### Contact Area
+
+- Subscribe to Mailing List
+- Follow on Social Networks
+- Address & Telephone
+- E-mail Address
