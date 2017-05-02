@@ -37,9 +37,10 @@
          - Title
          - Date
          - Author
-         - Categories / Terms
          - Image
-         - Short description
+         - Content Type Link (i.e., "News")
+         - Categories / Terms ( to be decided )
+         - Short description ( to be decided )
          - Link to View More
 
 
