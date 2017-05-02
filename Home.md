@@ -18,12 +18,12 @@ Specific Thematic Areas within the Platform will function the status of Microsit
 
 # Target Audience
 
-HIC Structures' Workers
-Members
-Students
-Academics
-Activists
-General Audience
+- HIC Structures' Workers
+- Members
+- Students
+- Academics
+- Activists
+- General Audience
 
 ### **New proposals:**
 
