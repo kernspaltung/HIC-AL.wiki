@@ -1,17 +1,24 @@
 # Espacio de Membresía
 
+HIC ha conceptualizado un Espacio de Membresía como un Lugar de Participación, en el cual las personas que son parte de una organización pueden ingresar para recibir información relevante, contribuir contenidos, y participar en algunas dinámicas internas de la red HIC.
+
+
+
+#### Contexto:
+
 
 - El 95% de la información que fluye en la Red es via E-mail
 - Los miembros no usa la lista de correos, mandan sus contribciones vai email
-- Los miembros QUIEREN que se publique sus Contenidos, que son principalmente:
+- Los miembros solicitan activamente que se publique sus Contenidos, que son principalmente:
    - Memorias de Eventos
    - Documentos
    - Fotos
    - Documentos Importantes
-- Se ha recibido la sugerencia de que funcione más como una Plataforma / INTRANET / herramientas de trabajo colaborativo
 
-### Espacio de Miembros
+#### Preguntas
 
+- ¿Qué tipo de interacciones imaginamos entre personas que son parte de una Organización Miembro?
+- ¿Qué tipo de interacciones imaginamos entre Organizaciones Miembro?
 
 ##### Funciones Actuales
 

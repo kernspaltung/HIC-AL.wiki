@@ -7,7 +7,7 @@
   - Global Network
   - Recent activity
 - About HIC
-- Activity 
+- Activity
   - Solidarity
     - Alerts and complaints
     - Urgent actions
@@ -37,5 +37,5 @@
       - Multimedia (videos, photographs, audios, maps, newsletters, art and design)
       - HIC Documents
       - Events memory
-    - Glossary (HICkipedia) 
+    - Glossary (HICkipedia)
   

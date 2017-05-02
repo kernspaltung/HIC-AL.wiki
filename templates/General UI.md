@@ -16,13 +16,10 @@ The General UI is comprised of multiple Navigation Menus. Most of them have mult
 - Page Scroll Menu
 - Sidebar 1
    - Thematic Areas
-   - Learning
-     - "Library" Link
-     - "Courses and Programs" Link
-     - "Glossary" Link
+   - Habitat Library
 - Sidebar 2
-   - Solidarity
-   - Working Groups
+   - Calendar
+   - Microsites
    - Featured
 - Filters
 - Footer
