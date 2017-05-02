@@ -41,3 +41,8 @@ HIC has conceptualized a Membership Space as a Place for Participation, in which
    - Global Network and Members
    - Network and External Actors
    - Members and other Members
+
+- (Proposal) Content Contributions for the Network (News, Calls to Solidarity, Publications, Events, etc.)
+- (Proposal) Member Organization's Internal Documents, for its members to view.
+
+- (Proposal) Member Organization's Internal Calendar, for its members to view.

@@ -22,7 +22,7 @@ HIC ha conceptualizado un Espacio de Membresía como un Lugar de Participación,
 
 ##### Funciones Actuales
 
-- Los usuarios loggeados tienen acceso a información de contacto de otros miembros (privados)
+- Los usuarios loggeados tienen acceso a información privada de contacto de otros miembros
 - Avisa qué Miembros están online
 - Actividades Globales del Miembro
 - Contribuciones del meimbro a Hic
@@ -40,3 +40,9 @@ HIC ha conceptualizado un Espacio de Membresía como un Lugar de Participación,
    - Red Global y Miembros
    - Red y Agentes externos
    - Miembros y Miembros
+
+
+- (Propuesta) Contribuición de Contenidos a la Red (Noticias, Llamados a la Solidaridad, Publicaciones, Eventos,etc.)
+- (Propuesta) Documentos Internos de una Organización Miembro, para sus miembros.
+
+- (Propuesta) Calendario Interno de una Organización Miembro, para sus miembros.
