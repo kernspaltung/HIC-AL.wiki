@@ -7,22 +7,22 @@ HIC ha conceptualizado un Espacio de Membresía como un Lugar de Participación,
 #### Contexto:
 
 
-- El 95% de la información que fluye en la Red es via E-mail
+- Un porcentaje muy alto de la información que fluye en la Red es via E-mail
 - Los miembros no usa la lista de correos, mandan sus contribciones vai email
 - Los miembros solicitan activamente que se publique sus Contenidos, que son principalmente:
    - Memorias de Eventos
-   - Documentos
+   - Documentación
    - Fotos
    - Documentos Importantes
 
 #### Preguntas
 
 - ¿Qué tipo de interacciones imaginamos entre personas que son parte de una Organización Miembro?
-- ¿Qué tipo de interacciones imaginamos entre Organizaciones Miembro?
+- ¿Qué tipo de interacciones imaginamos entre distintas Organizaciones Miembro?
 
 ##### Funciones Actuales
 
-- Los miembros loggeados tienen acceso a información de contacto de otros miembros (privados)
+- Los usuarios loggeados tienen acceso a información de contacto de otros miembros (privados)
 - Avisa qué Miembros están online
 - Actividades Globales del Miembro
 - Contribuciones del meimbro a Hic
