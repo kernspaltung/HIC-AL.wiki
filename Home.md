@@ -13,7 +13,7 @@ Specific Thematic Areas within the Platform will function the status of Microsit
 - [[Templates|Templates]]
 - [[Membership Space|Membership-Space]]
 - [[User Roles|User-Roles]]
-- Content Types
+- [[Content Types|Content-Types]]
 - Content Administration
 
 # Target Audience
