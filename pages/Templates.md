@@ -14,7 +14,7 @@
    - [[Member Account|Member-Account]]
    - [[Member Add Content|Member-Add-Content]]
 
-- [[News-Template|News-Template]]
+- [[News|News]]
 - [[Library|Library]]
 - [[Academia|Academia]]
    - [[Library|Library]]
@@ -46,7 +46,7 @@
 
 # Shared Components
 
-- [[Page Scroll Menu|Page Scroll-Menu]]
+- [[Page Scroll Menu|Page-Scroll-Menu]]
 - [[Content Grid|Content-Grid]]
 - [[Content List|Content-List]]
 - [[Map|Map]]
