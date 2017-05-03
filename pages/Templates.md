@@ -6,7 +6,7 @@
 - [[Archive|Archive]]
 - [[Calendar|Calendar]]
 - [[Calendar List|Calendar-List]]
-- [[Members Template|Members-Template]]
+- [[Members|Members]] **Still needs to be Conceptualized!!!**
    - [[Member Profile|Member-Profile]]
    - [[Member Sign-Up|Member-Sign-Up]]
    - [[Member Login|Member-Login]]
