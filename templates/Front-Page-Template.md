@@ -5,10 +5,10 @@
 - Cover
 - Featured Content Areas
 - Website Section Introduction
+- Solidarity
 - News
 - Calendar: Next Events
 - Academia: Courses And Programs
-- Solidarity
 - Habitat Concept Introduction
 - Members' Area
 - HIC Network
@@ -22,7 +22,7 @@
    - HIC-AL identity
      - Logo With Name
      - 1 introductory sentence
-   
+
 
    - Call To Actions
       - 2 Call to Actions
@@ -39,7 +39,7 @@
          - Author
          - Image
          - Content Type Link (i.e., "News")
-         - Categories / Terms ( to be decided )
+         - Region
          - Short description ( to be decided )
          - Link to View More
 
@@ -56,7 +56,7 @@ Quick introduction and link to each of the 5 Main sitemap's sections.
 #### Solidarity:
 Alerts, Urgent Action Appeals , Violation Records
    - Most recent / Featured Solidarity Content
-   - An expandable Grid with all active Solidarity Contents.
+   - Link to all Solidarity Contents
    - Each displayed Solidarity Content has:
       - Title
       - Image

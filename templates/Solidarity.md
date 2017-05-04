@@ -1,6 +1,9 @@
-# Urgent Information
+# Solidarity
 
-This template will showcase Urgent Notifications and information about recent critical situations regarding HIC-AL Members or Allies.
+This template will showcase all Solidarity-related contents:
+Calls to Solidarity,
+Urgent Action Appeals
+Violation Records
 
 
 - Alerts

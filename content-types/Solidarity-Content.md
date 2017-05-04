@@ -1,4 +1,4 @@
-# Urgent Information Item
+# Solidarity Content
 
 This Content Type works as a base for other more specific types: Alerts, U.A.A., and Violation records.
 

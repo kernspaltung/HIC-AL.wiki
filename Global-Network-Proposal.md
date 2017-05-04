@@ -6,6 +6,10 @@
 
 ### Community Management
 
+We need to plan a Community Management to
+
+- Organize the
+
 ### Editorial / Content Coordination
 
 ### Learning (HICademy or Academia)
