@@ -4,12 +4,12 @@
 
 - Cover
 - Featured Content Areas
+- Habitat Concept Introduction
 - Website Section Introduction
 - Solidarity
 - News
 - Calendar: Next Events
 - Academia: Courses And Programs
-- Habitat Concept Introduction
 - Members' Area
 - HIC Network
 - Recent News
