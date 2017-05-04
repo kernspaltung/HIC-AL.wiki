@@ -54,8 +54,10 @@ Quick introduction and link to each of the 5 Main sitemap's sections.
 
 
 #### Solidarity:
+
 Alerts, Urgent Action Appeals , Violation Records
-   - Most recent / Featured Solidarity Content
+
+   - Most recent / Featured [[Solidarity Content|Solidarity-Content]]
    - Link to all Solidarity Contents
    - Each displayed Solidarity Content has:
       - Title
