@@ -1,6 +1,9 @@
 # Solidarity Content
 
-This Content Type works as a base for other more specific types: Alerts, U.A.A., and Violation records.
+This Content Type works as a base for other more specific types:
+- [[Alert|Alert]]
+- [[Urgent Action Appeal|Urgent-Action-Appeal]]
+- [[Violation Record|Violation-Record]]
 
 Any Content of this Sort has the capability of being linked to other Content Types.
 
