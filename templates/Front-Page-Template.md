@@ -44,6 +44,15 @@
          - Link to View More
 
 
+#### Habitat Concept Introduction
+
+Title: "What is Habitat?"
+1 statement
+1 short paragraph
+
+
+
+
 #### Website Section Introduction
 
 Quick introduction and link to each of the 5 Main sitemap's sections.
@@ -67,14 +76,6 @@ Alerts, Urgent Action Appeals , Violation Records
       - HIC-AL Member Name
       - Region (_Name of City, Country_)
       - "View More" Link
-
-
-#### Habitat Concept Introduction
-
-Title: "What is Habitat?"
-1 statement
-2 short paragraphs
-
 
 
 #### Calendar
