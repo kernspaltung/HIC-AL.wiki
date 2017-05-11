@@ -47,18 +47,6 @@ This template will present the website's sitemap
 
 
 
-#### Recent News
-
-   - List of up to 6 recent News Items:
-      - Title
-      - Date
-      - Image
-      - Source + Link
-      - Region
-      - Categories
-      - "View More" Button Link
-
-
 #### Website Section Introduction
 
 Quick introduction and link to each of the 5 Main sitemap's sections.When activated, the viewport scrolls down to the corresponding section in the Front Page.
