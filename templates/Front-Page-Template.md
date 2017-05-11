@@ -187,7 +187,7 @@ A description for each thematic area, with link.
    - 1 Introductory paragraph
    - "View More" Button Link
 
-## Contact
+### Contact
 - Mailing List Suscription Invitation
 - Contact Info
 - Social Networks Links
