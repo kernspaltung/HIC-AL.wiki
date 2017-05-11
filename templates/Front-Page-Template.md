@@ -11,7 +11,7 @@ This template will present the website's sitemap
 - Website Sections Menu
 - Section Presentations:
    - Activity
-   - HIC
+   - About HIC
    - Thematic Areas
    - Working Groups
    - Learning
@@ -104,7 +104,7 @@ Alerts, Urgent Action Appeals , Violation Records
 - View Full Calendar Link
 
 
-### HIC
+### About HIC
 
 ###### Habitat Concept Introduction
 
