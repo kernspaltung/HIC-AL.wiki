@@ -8,7 +8,7 @@ This template will present the website's sitemap
 
 - Cover
 - Featured Content Areas
-- Website Sections Men
+- Website Sections Menu
 - Section Presentations:
    - Activity
    - HIC
