@@ -4,7 +4,7 @@ The Front Page will provide a Welcome space, seeking to quickly engage users wit
 
 This template will present the website's sitemap
 
-### Index:
+## Index:
 
 - Cover
 - Featured Content Areas
@@ -19,7 +19,7 @@ This template will present the website's sitemap
 
 
 
-#### Cover
+### Cover
    - Background Image
    - HIC-AL identity
      - Logo With Name
@@ -33,7 +33,7 @@ This template will present the website's sitemap
 
 
 
-#### Featured Content Areas
+### Featured Content Areas
    - Three Areas for placing Featured Content (any Content Type inside the Platform can be placed here). If there are no Featured Contents (or not enough), the platform will select up to 3 recent Content Items from all the Platform
       - Each Content Item has:
          - Title
@@ -47,7 +47,7 @@ This template will present the website's sitemap
 
 
 
-#### Website Section Introduction
+### Website Section Introduction
 
 Quick introduction and link to each of the 5 Main sitemap's sections.When activated, the viewport scrolls down to the corresponding section in the Front Page.
 - Each Section Introduction will have:
@@ -58,11 +58,11 @@ Quick introduction and link to each of the 5 Main sitemap's sections.When activa
 
 
 
-### Section Presentations:
+## Section Presentations:
 
-#### Activity
+### Activity
 
-###### Latest Contents
+##### Latest Contents
 
 Summaries from 3 latest Contents, from any Content Type.
 
@@ -73,7 +73,7 @@ Summaries from 3 latest Contents, from any Content Type.
    - Author
    - Excerpt
 
-###### Solidarity
+##### Solidarity
 
 Alerts, Urgent Action Appeals , Violation Records
 
@@ -89,7 +89,7 @@ Alerts, Urgent Action Appeals , Violation Records
   - "View More" Button Link
 
 
-###### Calendar
+##### Calendar
 - Recent Events
    - List of Recent Events         
 - Upcoming Events
@@ -104,7 +104,7 @@ Alerts, Urgent Action Appeals , Violation Records
 - View Full Calendar Link
 
 
-#### HIC
+### HIC
 
 ###### Habitat Concept Introduction
 
@@ -152,7 +152,7 @@ Alerts, Urgent Action Appeals , Violation Records
       - Link to Members' Map page.
 
 
-#### Thematic Areas
+### Thematic Areas
 A description for each thematic area, with link.
 - Title
 - Icon
@@ -160,7 +160,7 @@ A description for each thematic area, with link.
 - Button link
 
 
-#### Working Groups
+### Working Groups
 - Introductory paragraph explaining what Working Groups are.
 - List of Working Groups
   - Title
@@ -170,7 +170,7 @@ A description for each thematic area, with link.
 - Featured Content from Working Groups (i.e. a new Publication)
 
 
-#### Learning
+### Learning
 - Library
 - Introductory Text
 - Library
