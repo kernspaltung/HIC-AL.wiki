@@ -64,7 +64,7 @@ Quick introduction and link to each of the 5 Main sitemap's sections.When activa
 
 ##### Latest Contents
 
-Summaries from 3 latest Contents, from any Content Type.
+Summaries from 4 latest Contents, from any Content Type.
 
    - Title
    - Image
@@ -73,28 +73,30 @@ Summaries from 3 latest Contents, from any Content Type.
    - Author
    - Excerpt
 
+- Link to all Activities
+
 ##### Solidarity
 
-Alerts, Urgent Action Appeals , Violation Records
+Max. 3 Alerts, Urgent Action Appeals , Violation Records (if there are more, the component becomes a slider to be able to hold more info)
 
 - Most recent / Featured [[Solidarity Content|Solidarity-Content]]
 - Link to all Solidarity Contents
 - Each displayed Solidarity Content has:
   - Title
   - Image
-  - End and/or Start Dates
   - Short Description
   - HIC-AL Member Name
   - Region (_Name of City, Country_)
-  - "View More" Button Link
+  - "Act Now" Button Link
 
 
 ##### Calendar
-- Recent Events
-   - List of Recent Events         
+
 - Upcoming Events
    - Featured Upcoming Event
    - Scrollable List
+   - If there are no upcoming, the list shows Recent Past Events
+
 - Each Event Listing has:
    - Image
    - Title
@@ -122,8 +124,15 @@ Alerts, Urgent Action Appeals , Violation Records
 
 ###### Members
 
+- Introduction to Members Section
+   - Title
+   - 2 short paragraphs
+   - Link to Section
+   - Image: Map with markers
+      - Link to Members' Map page.
+
 - Featured / Latest Member Contributions
-   - List of 3 recent postings
+   - List of 4 recent postings
       - Title
       - Member
       - Region (_Name of City, Country_)
@@ -144,12 +153,6 @@ Alerts, Urgent Action Appeals , Violation Records
    - Sign-Up / Login Link Buttons
 
 
-- Introduction to Members Section
-   - Title
-   - 2 short paragraphs
-   - Link to Section
-   - Image: Map with markers
-      - Link to Members' Map page.
 
 
 ### Thematic Areas
@@ -171,8 +174,8 @@ A description for each thematic area, with link.
 
 
 ### Learning
-- Library
 - Introductory Text
+   - 3 paragraphs
 - Library
    - Slider with latest Publications         
    - Link Button
@@ -190,8 +193,8 @@ A description for each thematic area, with link.
 ### Contact
 - Mailing List Suscription Invitation
 - Contact Info
-- Social Networks Links
+   - Social Networks Links
+   - Address & Telephone
+   - E-mail Address
 - Social Networks Feeds
-- Address & Telephone
-- E-mail Address
 - Contact Form
