@@ -50,7 +50,7 @@ This template will present the website's sitemap
 
 - HIC
    - Title: HIC
-   - Text: Short Coalition Text
+   - Text: 2 short paragraphs
    - Button: "About HIC" Link
 - Habitat Concept
    - Photo
@@ -72,24 +72,53 @@ Quick introduction and link to each of the 5 Main sitemap's sections.When activa
 
 ### Activity
 
-Lists of Recent Content for each Activity Section. Each List will present a Title, Icon, and Content List. "News" will present the most recent Content in an expanded format.
+Lists of Recent Content for each Activity Section. Each List will present a Title, Icon,  Content List, and "View More" Button Link. On larger screens, "News" will present the most recent Content in a larger format.
 
 - News
+   - Featured
+      - Title
+      - Image
+      - Description
+      - Publication Date
+      - Tags (2)
+   - Normal
+      - Title
+      - Image
+      - Publication Date
+      - Tags (2)
+
 - Courses
+   - Title
+   - Image
+   - Dates (optional)
+      - Start Date
+      - End Date
+   - Place Link (optional)
+
 - Calendar
+   - Date
+   - Title
+   - Place Link (optional)
+   - Image
+
 - Solidarity
+   - Image
+   - Title
+   - Region, Country (optional)
+   - Publication Date
 
 
 
 ### Working Groups
 
 - List of Working Groups
-- Title
-- Image
-- Short description sentence
-- Link Button
+   - Title
+   - Image
+   - Short description sentence
+   - Link Button
 
 ### Library
+
 - Publications List
    - List of Recent Publications
       - Title
@@ -103,19 +132,29 @@ Lists of Recent Content for each Activity Section. Each List will present a Titl
    - Each Link has:
       - Title
       - Image
+      - "View More" Link
       - Description: 1 sentence
 
 ### About HIC
 
+- Introduction
+   - 2 paragraphs
+   - "About HIC" link button
 - List of Main HIC structures Links
-- "View Documents" button link
+- Documents
+   - Text: 1 paragraph explaining Documents
+   - "View Documents" button link
 - Thematic Areas
    - Icon
    - Name
 - Membership:
    - Title: "Membership"
+   - Text: Explanation of Membership. 1 paragraph
    - Map Image: Link to Membership website
-   - Member Calls to Action
+   - Member Calls to Action (2-3)
+      - Title
+      - Short description
+      - Action Button Link with author-specified Text
 
 
 
@@ -123,93 +162,17 @@ Lists of Recent Content for each Activity Section. Each List will present a Titl
 
 
 ### Contact
-- Contact Info
-   - Social Networks Links
-   - Address & Telephone
+
+- Contact Information
+   - Address
+   - Telephone
    - E-mail Address
+   - Social Networks Links
+      - Icon
 - Mailing List Suscription Invitation
+   - Text: One sentence inviting to Register
+   - Form:
+      - Email input field
+      - Submit Button
 - Twitter Feed
 - Facebook Feed
-
-
-
-
-
-
-# tmp:
-
-
-Summaries from 4 latest Contents, from any Content Type.
-
-   - Title
-   - Image
-   - Publication Date
-   - Content Type
-   - Author
-   - Excerpt
-
-- Link to all Activities
-
-##### Solidarity
-
-Max. 3 Alerts, Urgent Action Appeals , Violation Records (if there are more, the component becomes a slider to be able to hold more info)
-
-- Most recent / Featured [[Solidarity Content|Solidarity-Content]]
-- Link to all Solidarity Contents
-- Each displayed Solidarity Content has:
-  - Title
-  - Image
-  - Short Description
-  - HIC-AL Member Name
-  - Region (_Name of City, Country_)
-  - "Act Now" Button Link
-
-
-##### Calendar
-
-- Upcoming Events
-   - Featured Upcoming Event
-   - Scrollable List
-   - If there are no upcoming, the list shows Recent Past Events
-
-- Each Event Listing has:
-   - Image
-   - Title
-   - Date
-   - Brief introductory text
-   - "View More" Button Link
-- View Full Calendar Link
-
-
-
-
-# tmp members :
-
-
-- Introduction to Members Section
-   - Title
-   - 2 short paragraphs
-   - Link to Section
-   - Image: Map with markers
-      - Link to Members' Map page.
-
-- Featured / Latest Member Contributions
-   - List of 4 recent postings
-      - Title
-      - Member
-      - Region (_Name of City, Country_)
-      - Date
-      - Image
-      - Excerpt
-      - "View More" link
-   - Link to all Postings
-
-- Member Calls to Action: (i.e., participate in elections)
-  - 1 or 2 Calls To Action
-     - Short Sentence
-     - Button with Label
-
-- Member Invitation
-   - Icon
-   - 1 short paragraph
-   - Sign-Up / Login Link Buttons
