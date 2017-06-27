@@ -3,10 +3,10 @@
 - [[General UI|General-UI]]
 - [[Front Page Template|Front-Page-Template]]
 - [[Solidarity|Solidarity]]
-- [[Archive|Archive]]
+- [[Activity|Activity]]
+- [[Archives|Archives]]
 - [[Calendar|Calendar]]
-- [[Calendar List|Calendar-List]]
-- [[Members|Members]] **Still needs to be Conceptualized!!!**
+- [[Members|Members]]
    - [[Member Profile|Member-Profile]]
    - [[Member Sign-Up|Member-Sign-Up]]
    - [[Member Login|Member-Login]]
@@ -15,7 +15,6 @@
    - [[Member Add Content|Member-Add-Content]]
 
 - [[News|News]]
-- [[Library|Library]]
 - [[Academia|Academia]]
    - [[Library|Library]]
    - [[Courses|Courses]]
@@ -24,8 +23,7 @@
    - [[Glossary|Glossary]]
 - [[Microsites|Microsites]]
 - [[Microsite|Microsite]]
-- [[Thematic Area|Thematic Area]]
-- [[Themes List|Themes-List]]
+- [[Themes|Themes]]
 - [[Theme|Theme]]
 - [[Single Page|Single-Page]]
 - [[Hierarchical Page|Hierarchical-Page]]
@@ -41,6 +39,9 @@
    - Member
    - Event
    - Media Item
+   - Faculty Member
+   - Learning Material
+   - Glossary Term
    - Course
    - HICipedia term
 

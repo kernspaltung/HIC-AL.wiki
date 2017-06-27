@@ -1,4 +1,4 @@
-# Archives
+# Activity
 
 A template for displaying Content Types in a chronological order. Provides Filtering and Content Navigation.
 

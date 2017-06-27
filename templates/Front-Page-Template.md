@@ -4,17 +4,18 @@ The Front Page will provide a Welcome space, seeking to quickly engage users wit
 
 This template will present the website's sitemap
 
+
+
 ## Index:
 
 - Cover
 - Featured Content Areas
-- Website Sections Menu
-- Section Presentations:
-   - Activity
-   - About HIC
-   - Thematic Areas
-   - Working Groups
-   - Learning
+- HIC introduction
+- Website Section Introduction
+- Recent Activity
+- Working Groups
+- Library
+- About HIC
 - Contact
 
 
@@ -24,7 +25,6 @@ This template will present the website's sitemap
    - HIC-AL identity
      - Logo With Name
      - 1 introductory sentence
-
 
    - Call To Actions
       - 2 Call to Actions
@@ -46,6 +46,16 @@ This template will present the website's sitemap
          - Link to View More
 
 
+### HIC-AL introduction
+
+- HIC
+   - Title: HIC
+   - Text: Short Coalition Text
+   - Button: "About HIC" Link
+- Habitat Concept
+   - Photo
+   - Title: Habitat
+   - Text: Habitat Concept Introduction (1 paragraph)
 
 ### Website Section Introduction
 
@@ -62,7 +72,72 @@ Quick introduction and link to each of the 5 Main sitemap's sections.When activa
 
 ### Activity
 
-##### Latest Contents
+Lists of Recent Content for each Activity Section. Each List will present a Title, Icon, and Content List. "News" will present the most recent Content in an expanded format.
+
+- News
+- Courses
+- Calendar
+- Solidarity
+
+
+
+### Working Groups
+
+- List of Working Groups
+- Title
+- Image
+- Short description sentence
+- Link Button
+
+### Library
+- Publications List
+   - List of Recent Publications
+      - Title
+      - Cover Image
+      - Author
+- Section Links:
+   - Multimedia
+   - Exhibitions
+   - Cartography
+   - Glossary
+   - Each Link has:
+      - Title
+      - Image
+      - Description: 1 sentence
+
+### About HIC
+
+- List of Main HIC structures Links
+- "View Documents" button link
+- Thematic Areas
+   - Icon
+   - Name
+- Membership:
+   - Title: "Membership"
+   - Map Image: Link to Membership website
+   - Member Calls to Action
+
+
+
+
+
+
+### Contact
+- Contact Info
+   - Social Networks Links
+   - Address & Telephone
+   - E-mail Address
+- Mailing List Suscription Invitation
+- Twitter Feed
+- Facebook Feed
+
+
+
+
+
+
+# tmp:
+
 
 Summaries from 4 latest Contents, from any Content Type.
 
@@ -106,23 +181,10 @@ Max. 3 Alerts, Urgent Action Appeals , Violation Records (if there are more, the
 - View Full Calendar Link
 
 
-### About HIC
 
-###### Habitat Concept Introduction
 
-- Title: "What is Habitat?"
-- 1 statement
-- 1 short paragraph
+# tmp members :
 
-###### Introduction to Coalition
-
-- Title
-- 2 paragraphs
-- Image
-- "View More" Button Link
-- List of Main HIC structures Links
-
-###### Members
 
 - Introduction to Members Section
    - Title
@@ -151,50 +213,3 @@ Max. 3 Alerts, Urgent Action Appeals , Violation Records (if there are more, the
    - Icon
    - 1 short paragraph
    - Sign-Up / Login Link Buttons
-
-
-
-
-### Thematic Areas
-A description for each thematic area, with link.
-- Title
-- Icon
-- Short introductory sentence
-- Button link
-
-
-### Working Groups
-- Introductory paragraph explaining what Working Groups are.
-- List of Working Groups
-  - Title
-  - Image
-  - Short description sentence
-  - Link Button
-- Featured Content from Working Groups (i.e. a new Publication)
-
-
-### Learning
-- Introductory Text
-   - 3 paragraphs
-- Library
-   - Slider with latest Publications         
-   - Link Button
-- Courses and Programs
-   - Current
-   - Upcoming
-   - "View More" Button Link
-- Faculty
-   - Paragraph describing what Faculty is.
-   - "View More" Button Link
-- Glossary
-   - 1 Introductory paragraph
-   - "View More" Button Link
-
-### Contact
-- Mailing List Suscription Invitation
-- Contact Info
-   - Social Networks Links
-   - Address & Telephone
-   - E-mail Address
-- Social Networks Feeds
-- Contact Form
