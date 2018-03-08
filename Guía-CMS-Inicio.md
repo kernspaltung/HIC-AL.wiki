@@ -1,30 +1,30 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-- [Portada](#portada)
-  - [Logo Portada](#logo-portada)
-  - [Imagen fondo Portada](#imagen-fondo-portada)
-  - [Textos Organicación](#textos-organicacin)
-- [Menú de Seciones](#men-de-seciones)
-- [Destacadas](#destacadas)
-- [Actividad](#actividad)
-- [Membresía](#membresa)
-  - [Hic en América Latina](#hic-en-amrica-latina)
-  - [Actividad de Miembros](#actividad-de-miembros)
-  - [HIC en el mundo](#hic-en-el-mundo)
-  - [La palabra de miembr@s y amig@s](#la-palabra-de-miembrs-y-amigs)
-- [Iniciativas y Grupos de Trabajo](#iniciativas-y-grupos-de-trabajo)
-- [Biblioteca](#biblioteca)
-  - [Publicaciones](#publicaciones)
-  - [Multimedia](#multimedia)
-  - [Redes](#redes)
-  - [Documentos](#documentos)
-- [Acerca de HIC](#acerca-de-hic)
-  - [Áreas Temáticas](#reas-temticas)
-  - [La coalición](#la-coalicin)
-  - [Estructuras](#estructuras)
-  - [Documentos](#documentos)
-  - [Boletín de Noticias](#boletn-de-noticias)
-  - [Contacto](#contacto)
+	- [Portada](#portada)
+			- [Logo Portada](#logo-portada)
+			- [Imagen fondo Portada](#imagen-fondo-portada)
+			- [Textos Organicación](#textos-organicacin)
+	- [Menu de Seciones](#menu-de-seciones)
+	- [Destacadas](#destacadas)
+	- [Actividad](#actividad)
+	- [Membresia](#membresia)
+			- [Hic en America Latina](#hic-en-america-latina)
+			- [Actividad de Miembros](#actividad-de-miembros)
+			- [HIC en el mundo](#hic-en-el-mundo)
+			- [La palabra de miembros y amigos](#la-palabra-de-miembros-y-amigos)
+	- [Iniciativas y Grupos de Trabajo](#iniciativas-y-grupos-de-trabajo)
+	- [Biblioteca](#biblioteca)
+			- [Publicaciones](#publicaciones)
+			- [Multimedia](#multimedia)
+			- [Redes](#redes)
+			- [Documentos](#documentos)
+	- [Acerca de HIC](#acerca-de-hic)
+			- [Áreas Temáticas](#reas-temticas)
+			- [La coalición](#la-coalicin)
+			- [Estructuras](#estructuras)
+			- [Documentos](#documentos)
+			- [Boletin](#boletin)
+			- [Contacto](#contacto)
 
 <!-- /TOC -->
 
@@ -47,7 +47,7 @@
 *Settings -> HIC-AL Theme Settings -> Información de la Organización*
 
 
-## Menú de Seciones
+## Menu de Seciones
 
 - Integrado por Páginas de Wordpress.
 - Se muestran automáticamente las páginas que tienen asignado "Inicio" como superior.
@@ -76,30 +76,28 @@
   - Artículos (*Entradas con la Categoría "Artículos"*)
 
 
-## Membresía
+## Membresia
 
-#### Hic en América Latina
+#### Hic en America Latina
 
 - Imagen:
 *Páginas -> Membresía -> HIC en América Latina -> Imagen Destacada*
+
 - Texto
 *Páginas -> Membresía -> HIC en América Latina -> Extracto*
 
 #### Actividad de Miembros
 
-- Integrada automáticamente por Contenidos por cualquier usuario del tipo **Miembro**
+Integrada automáticamente por Contenidos por cualquier usuario del tipo **Miembro**
 
 #### HIC en el mundo
 
 *Páginas -> Membresía -> HIC en el mundo -> Extracto*
 
-#### La palabra de miembr@s y amig@s
+#### La palabra de miembros y amigos
 
 *Entradas -> Categorías -> Palabra de miembros y amig@s*
 
- #### La palabra de miembr@s y amig@s
-
-*Entradas -> Categorías -> Palabra de miembros y amig@s*
 
 
 ## Iniciativas y Grupos de Trabajo
@@ -119,6 +117,7 @@
 #### Multimedia
 
 *Tipo de Contenido: Contenido Multimedia*
+
 *Contenido Multimedia -> Media Type -> Video, Audio, Fotografía*
 
 #### Redes
@@ -137,24 +136,35 @@
 
 #### La coalición
 
-- Se muestran Páginas hijas de Coalición
+Se muestran Páginas hijas de Coalición
+
 *Páginas -> Nueva/Editar -> Superior -> La coalición*
+
+*Páginas -> La coalición -> \**
 
 
 #### Estructuras
-- Contenido de Página "Estructuras"
-*Páginas -> Estructuras -> Editar*
+
+Contenido de Página "Estructuras"
+
+*Páginas -> Acerca de HIC -> Estructuras -> Editar*
 
 
 #### Documentos
-- Documentos con Tipo de Documento "Interno"
+
+Documentos con Tipo de Documento "Interno"
+
 *Documento -> Nuevo/Editar -> Tipo de Documento -> Interno*
 
 
-#### Boletín de Noticias
-- Documentos con Tipo de Documento "Boletín de Noticias"
+#### Boletin
+
+Documentos con Tipo de Documento "Boletín de Noticias"
+
 *Documento -> Nuevo/Editar -> Tipo de Documento -> Boletín de Noticias*
 
 #### Contacto
-- Contenido de Página "Contacto"
-*Páginas -> Estructuras -> Editar*
+
+Contenido de Página "Contacto"
+
+*Páginas -> Acerca de HIC -> Contacto -> Editar*
